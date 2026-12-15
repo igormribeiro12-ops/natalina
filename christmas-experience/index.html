@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Merry Christmas 2026</title>
+  <meta name="description" content="A small Christmas gift, drawn in code: an ASCII tree under a starry sky.">
+  <meta name="theme-color" content="#03050c">
+  <meta property="og:title" content="Merry Christmas 2026">
+  <meta property="og:description" content="A small Christmas gift, drawn in code.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2303050c'/%3E%3Cpath d='M16 4l2.6 8.4H27l-6.8 5 2.6 8.3L16 20.6l-6.8 5.1 2.6-8.3-6.8-5h8.4z' fill='%23f3c969'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Great+Vibes&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-scene="intro">
+
+  <!-- Ambient layers -->
+  <canvas id="sky" aria-hidden="true"></canvas>
+  <div class="aura aura-tree" aria-hidden="true"></div>
+  <div class="aura aura-rose" aria-hidden="true"></div>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <!-- Terminal-style caption -->
+  <p class="caption" id="caption" aria-hidden="true"></p>
+
+  <!-- Intro / gift box -->
+  <section class="intro" id="intro" aria-label="Welcome">
+    <p class="intro-kicker">December &middot; 2026</p>
+    <h1 class="intro-title">A little gift,<br>written in code</h1>
+    <button class="start-btn" id="startBtn" type="button">
+      <span>open</span>
+    </button>
+    <p class="intro-hint">best with sound on</p>
+  </section>
+
+  <!-- Scenes -->
+  <main class="stage" id="stage">
+
+    <section class="scene scene-tree" id="sceneTree" aria-label="An ASCII Christmas tree">
+      <div class="art-box">
+        <pre class="art tree-art" id="treeArt" aria-hidden="true"></pre>
+      </div>
+      <div class="message">
+        <h2 class="title" aria-label="Merry Christmas 2026">
+          <span class="script" data-split>Merry Christmas</span>
+          <span class="year" data-split>2026</span>
+        </h2>
+        <p class="sub">May your Christmas be filled with light, love and beautiful moments.</p>
+      </div>
+    </section>
+
+    <section class="scene scene-rose" id="sceneRose" aria-label="An ASCII rose">
+      <div class="art-box">
+        <pre class="art rose-art" id="roseArt" aria-hidden="true"></pre>
+      </div>
+      <div class="message">
+        <h2 class="title rose-title" aria-label="For You">
+          <span class="script" data-split>For You</span>
+        </h2>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Controls -->
+  <nav class="controls" id="controls" aria-label="Experience controls">
+    <button class="ctrl" id="restartBtn" type="button" aria-label="Restart animation" title="Restart animation">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 12a8.5 8.5 0 1 0 2.6-6.1"/><path d="M3.5 4v4.6h4.6"/></svg>
+      <span class="lbl">replay</span>
+    </button>
+    <button class="ctrl" id="sceneBtn" type="button" aria-label="Show the rose" title="Switch scene">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h13l-3.5-3.5"/><path d="M19 16H6l3.5 3.5"/></svg>
+      <span class="lbl" id="sceneLbl">rose</span>
+    </button>
+    <button class="ctrl" id="musicBtn" type="button" aria-label="Turn music on" aria-pressed="false" title="Music">
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 9.5v5h3.6L12 18.5v-13L7.6 9.5z"/>
+        <g class="snd-on"><path d="M15.5 9a4.2 4.2 0 0 1 0 6"/><path d="M18 6.5a7.8 7.8 0 0 1 0 11"/></g>
+        <g class="snd-off"><path d="M16 9.5l5 5"/><path d="M21 9.5l-5 5"/></g>
+      </svg>
+      <span class="lbl" id="musicLbl">music</span>
+    </button>
+  </nav>
+
+  <button class="more" id="moreBtn" type="button" tabindex="-1">there's one more thing &rarr;</button>
+
+  <!-- Optional local soundtrack. If the file is missing, a gentle synthesized music box plays instead. -->
+  <audio id="bgm" src="assets/christmas-ambient.mp3" loop preload="none"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

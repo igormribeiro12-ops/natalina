@@ -1,0 +1,8 @@
+Coloque aqui o arquivo de musica ambiente com o nome exato:
+
+    christmas-ambient.mp3
+
+Use apenas musica livre de direitos (dominio publico ou licenca Creative Commons
+que permita o uso). Enquanto o arquivo nao existir, o site toca automaticamente
+uma caixinha de musica sintetizada com "Silent Night" (Franz Gruber, 1818 -
+dominio publico), gerada pelo proprio codigo via Web Audio API.
