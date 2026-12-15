@@ -7,7 +7,7 @@ Feito só com HTML5, CSS3 e JavaScript puro. Não usa frameworks, build, GIFs ne
 ## Estrutura
 
 ```text
-christmas-experience/
+natalina/
 ├── index.html      # marcação das cenas, controles e áudio
 ├── style.css       # identidade visual, animações e responsividade
 ├── script.js       # geradores ASCII, diretor de cenas, céu em canvas, música
@@ -23,8 +23,7 @@ Opção 1: abra o `index.html` direto no navegador (duplo clique). Tudo funciona
 Opção 2 (recomendada, porque simula a hospedagem real): sirva a pasta com um servidor estático.
 
 ```bash
-cd christmas-experience
-
+# na raiz do repositório
 # Python
 python -m http.server 8080
 
@@ -36,12 +35,12 @@ Depois, abra `http://localhost:8080`.
 
 ## Publicação
 
-É um site 100% estático. Basta enviar a pasta `christmas-experience/` para qualquer hospedagem:
+É um site 100% estático com o `index.html` na raiz do repositório. Não há comando de build:
 
-- **Netlify**: arraste a pasta em <https://app.netlify.com/drop>.
-- **Vercel**: `npx vercel` dentro da pasta.
-- **GitHub Pages**: faça o commit da pasta e ative o Pages em *Settings → Pages* (se a pasta não for a raiz do repositório, mova os arquivos para a raiz ou para `/docs`).
-- **Cloudflare Pages**: use a pasta como diretório de saída, sem comando de build.
+- **Vercel**: importe o repositório com o Framework Preset **Other** e o Root Directory na raiz (`./`).
+- **Netlify**: arraste a pasta do projeto em <https://app.netlify.com/drop>.
+- **GitHub Pages**: em *Settings → Pages*, escolha a branch `main` e a pasta `/ (root)`.
+- **Cloudflare Pages**: deixe o diretório de saída como `/`, sem comando de build.
 
 ## Música
 
