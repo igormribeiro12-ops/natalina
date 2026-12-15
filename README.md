@@ -12,7 +12,8 @@ natalina/
 ├── style.css       # identidade visual, animações e responsividade
 ├── script.js       # geradores ASCII, diretor de cenas, céu em canvas, música
 ├── assets/
-│   └── christmas-ambient.mp3   # (opcional; você adiciona)
+│   ├── SOBRE-O-AUDIO.txt         # instruções do áudio
+│   └── christmas-ambient.mp3     # opcional: você adiciona
 └── README.md
 ```
 
@@ -20,15 +21,14 @@ natalina/
 
 Opção 1: abra o `index.html` direto no navegador (duplo clique). Tudo funciona assim.
 
-Opção 2 (recomendada, porque simula a hospedagem real): sirva a pasta com um servidor estático.
+Opção 2 (recomendada, porque simula a hospedagem real): rode um servidor estático na raiz do repositório.
 
 ```bash
-# na raiz do repositório
-# Python
+# com Python
 python -m http.server 8080
 
-# ou Node
-npx serve .
+# ou com Node
+npx serve . -l 8080
 ```
 
 Depois, abra `http://localhost:8080`.
@@ -37,7 +37,7 @@ Depois, abra `http://localhost:8080`.
 
 É um site 100% estático com o `index.html` na raiz do repositório. Não há comando de build:
 
-- **Vercel**: importe o repositório com o Framework Preset **Other** e o Root Directory na raiz (`./`).
+- **Vercel**: importe o repositório com o Framework Preset **Other**, deixe o Root Directory vazio (raiz) e não preencha comando de build nem Output Directory.
 - **Netlify**: arraste a pasta do projeto em <https://app.netlify.com/drop>.
 - **GitHub Pages**: em *Settings → Pages*, escolha a branch `main` e a pasta `/ (root)`.
 - **Cloudflare Pages**: deixe o diretório de saída como `/`, sem comando de build.
@@ -53,9 +53,9 @@ Depois, abra `http://localhost:8080`.
 ## Experiência
 
 1. **Abertura**: tela de convite sobre o céu estrelado.
-2. **Árvore**: um "terminal" no canto digita `./draw --tree --lights --gifts`. A árvore é desenhada linha a linha, com os galhos, o garland dourado, as luzes, o tronco, os presentes e a neve no chão. A estrela do topo aparece por último, com uma explosão de brilhos. Em seguida as luzes acendem e piscam.
+2. **Árvore**: um "terminal" no canto digita `./draw --tree --lights --gifts`. A árvore é desenhada linha a linha, com os galhos, o festão dourado, as luzes, o tronco, os presentes e a neve no chão. A estrela do topo aparece por último, com uma explosão de brilhos. Em seguida as luzes acendem e piscam.
 3. **Mensagem**: "Merry Christmas 2026" é escrita letra a letra e depois surge a frase de votos.
-4. **Rosa**: pelo convite "there's one more thing →" ou pelo botão de troca de cena. O caule cresce de baixo para cima, as folhas se abrem e o botão floresce em espiral. Depois aparece "For You".
+4. **Rosa**: pelo convite "there's one more thing →" ou pelo botão de troca de cena. O caule cresce de baixo para cima, as folhas se abrem e a flor desabrocha em espiral. Depois aparece "For You".
 
 ### Controles
 
