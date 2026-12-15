@@ -568,7 +568,8 @@ body.started .controls {
   .message { flex: 0 1 42%; }
   .title .script { font-size: clamp(1.9rem, 5.4vw, 2.8rem); }
   .controls { bottom: calc(10px + env(safe-area-inset-bottom)); }
-  .ctrl { height: 32px; }
+  .ctrl { height: 34px; width: 40px; padding: 0; justify-content: center; }
+  .ctrl .lbl { display: none; }
   .more { left: auto; right: calc(20px + env(safe-area-inset-right)); bottom: calc(14px + env(safe-area-inset-bottom)); transform: translateY(6px); }
   body.show-more .more { transform: none; }
 }
